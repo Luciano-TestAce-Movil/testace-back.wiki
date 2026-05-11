@@ -3,7 +3,7 @@
 
 ***
 
-## 👨‍💻 Equipo de Desarrollo
+## Equipo de Desarrollo
 
 - **[Pablo Valentín Sosa Luque](https://github.com/ValentixoRandom)**
 - **[Lucía Abigail Chavez Sosa](https://github.com/lucia8307)**
