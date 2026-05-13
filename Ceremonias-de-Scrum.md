@@ -12,8 +12,9 @@ En esta segunda evidencia, el equipo inicia el Sprint 1 dando funcionalidad real
 
 - **Scrum Master:** Lucia Abigail Chavez Sosa
 
-- **Developers:** Pablo Valentín Sosa Luque, Leandro Manuel Quiroga Perez, Cristian Felipe Pasquevich, Luciano Nazareno Di Leo Rodriguez
+- **Developers:** Pablo Valentín Sosa Luque, Leandro Manuel Quiroga Perez, Cristian Felipe Pasquevich 
 
+- **QA:** Luciano Nazareno Di Leo Rodriguez
 
  _**Asignamos las tareas específicas**_
 
