@@ -19,8 +19,7 @@ En esta segunda evidencia, el equipo inicia el Sprint 1 dando funcionalidad real
  _**Asignamos las tareas específicas**_
 
 - **Valentin:**
-Quiénes Somos: Sección informativa que comunique la identidad, misión y propósito de la organización o proyecto.
-Página que exponga los exámenes populares/recientes. 
+Quiénes Somos: Sección informativa que comunique la identidad, misión y propósito de la organización o proyecto. 
 DocProyecto: Alcance del proyecto 
 
 - **Lucia:** 
