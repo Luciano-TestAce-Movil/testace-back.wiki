@@ -7,7 +7,7 @@
 En esta segunda evidencia, el equipo inicia el Sprint 1 dando funcionalidad real a la aplicación. El foco está en estructurar la arquitectura del frontend con Angular, implementar el backend con operaciones CRUD completas sobre la base de datos MySQL, y producir documentación profesional del proyecto siguiendo las pautas de la materia Desarrollo de Software.
 
 ## _Sprint Planning_:
-## Definimos los roles del equipo
+ _**Definimos los roles del equipo**_
 - **Product Owner:** Lara Gele
 
 - **Scrum Master:** Lucia Abigail Chavez Sosa
@@ -15,7 +15,7 @@ En esta segunda evidencia, el equipo inicia el Sprint 1 dando funcionalidad real
 - **Developers:** Pablo Valentín Sosa Luque, Leandro Manuel Quiroga Perez, Cristian Felipe Pasquevich, Luciano Nazareno Di Leo Rodriguez
 
 
-## Asignamos las tareas específicas
+ _**Asignamos las tareas específicas**_
 
 - **Valentin:**
 Quiénes Somos: Sección informativa que comunique la identidad, misión y propósito de la organización o proyecto.
