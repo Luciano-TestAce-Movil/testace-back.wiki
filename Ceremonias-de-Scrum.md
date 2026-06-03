@@ -57,6 +57,8 @@ DocProyecto: Identificación de stakeholders y roles del equipo
 ## _Daily Scrum:_
 Las [Actas de Reunión](https://docs.google.com/document/d/1glfrZ9zYLRe8d10xqPfx9JrojWtv7B4aG9xTkBIJf7o/edit?usp=sharing) N° 4 y 5 representan las reuniones de este Sprint
 
+---
+
 # Sprint 2
 ## _Sprint Planning_:
 
