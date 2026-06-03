@@ -1,2 +1,3 @@
 - ## [Actas de Reunión](https://docs.google.com/document/d/1glfrZ9zYLRe8d10xqPfx9JrojWtv7B4aG9xTkBIJf7o/edit?usp=sharing)
 - ## [Documento modelo (Desarrollo de Software)](https://docs.google.com/document/d/1OgEfYyUbpwPBdwnTcV8E0bqb_rXPupJ_K7e7BXA6Sso/edit?usp=sharing)
+- ## [Mapa de Stakeholders](https://drive.google.com/file/d/1oqwj79XQwwaB1WpvkjgIv-Ef3zSwErE4/view?usp=sharing)
