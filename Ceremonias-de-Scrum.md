@@ -110,7 +110,9 @@ Actualización del documento ABP (Cronograma).
 Durante el Sprint se realizaron tres reuniones de seguimiento:
 
 -**Daily Scrum Nº1:** Se realizó un seguimiento general del Sprint, verificando el avance de las tareas asignadas y el cumplimiento de los objetivos establecidos durante la planificación.
+
 -**Daily Scrum Nº2:** Resolución de problemas relacionados con las migraciones del backend en Django. Se decidió reconstruir el backend desde una versión funcional y volver a configurar las migraciones para garantizar la estabilidad del proyecto.
+
 -**Daily Scrum Nº3** Revisión final previa a la entrega. Se verificó el estado de las funcionalidades desarrolladas, la integración general del sistema y la actualización de la documentación.
 
 Las [Actas de Reunión](https://docs.google.com/document/d/1glfrZ9zYLRe8d10xqPfx9JrojWtv7B4aG9xTkBIJf7o/edit?usp=sharing) N° 6, 7 y 8 representan las reuniones de este Sprint
